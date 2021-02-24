@@ -27,13 +27,8 @@
 
 ### Table of Contents
 
-Artifact Package Content
-Development Environment and System Requirements
-Installation Guide
-Input File
-OutPut Files
-Quick guide for generating main results
-Artifact Package Content
+3
+
 
 The submitted artifact package content is composed of three main files:
 
